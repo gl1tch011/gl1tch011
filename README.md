@@ -1,48 +1,31 @@
-# 👋 Hi there, I'm Babek  
+# Babek Resulov (`gl1tch011`)
 
-## 🚀 About Me
-- 🥈 **National Python Olympiad** – 2nd place winner 🇦🇿  
-- 💻 Passionate about **software development** and exploring new technologies  
-- 📚 Sharing knowledge by creating **Python tutorials**  
-- 🌱 Currently learning **C++** and **Java**  
-- 🔭 Building projects with **Tkinter** and **Pygame**  
-- ⚡ Fun fact: I enjoy solving problems immediately, not tomorrow 😎  
+Computer Science undergraduate at **Mingachevir State University**. Currently learning **AI Engineering** while building web apps, desktop tools, and game mods.
+
+Two-time semifinalist in Azerbaijan's **Republican Subject Olympiad in Informatics**.
 
 ---
 
-## 🛠️ Tech Stack  
+### Projects
 
-### 🔥 Languages  
-![Python](https://img.shields.io/badge/Python-Immediate-blue?logo=python&logoColor=white)  
-![C++](https://img.shields.io/badge/C++-Beginner-lightgrey?logo=cplusplus&logoColor=white)  
-![Java](https://img.shields.io/badge/Java-Beginner-orange?logo=java&logoColor=white)  
-
-### 🧰 Frameworks & Tools  
-![Tkinter](https://img.shields.io/badge/Tkinter-GUI-green)  
-![Pygame](https://img.shields.io/badge/Pygame-2D%20Games-yellow)  
-![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-C++-black?logo=unrealengine)  
-![Unity](https://img.shields.io/badge/Unity-C%23-black?logo=unity)  
-
-### ⚙️ Others  
-![Git](https://img.shields.io/badge/Git-Version%20Control-red?logo=git)  
-![Linux](https://img.shields.io/badge/Linux-Terminal-yellow?logo=linux)  
-![API](https://img.shields.io/badge/REST-API-blue)  
-![WebSocket](https://img.shields.io/badge/WebSocket-Realtime-green)  
+- **[Subtext](https://subtext-swart.vercel.app)** — Academic literature search, citation management, and real-time plagiarism checking platform built with Next.js. Presented at the I Student Research and Innovation Forum at MSU.
+- **[RemoteIt](https://gl1tch011.github.io/RemoteIt)** — Cross-device remote utility tool.
+- **[TarixBlitz](https://github.com/gl1tch011/TarixBlitz)** — Interactive history study web app built for university coursework.
+- **Find It** — Python-based Windows desktop file-search utility packaged with Inno Setup (1,000+ downloads).
+- **Game Modding** — Custom scripts and prototypes across Unreal Engine, GameMaker Language, REFramework, and BO2 Plutonium T6.
 
 ---
 
-## ✨ Projects  
-- 📱 **Restaurant App** – Azerbaijani style UI (Python + Tkinter)  
-- 🗂️ **Inventory & Calculator Management** – Government approved project  
-- 📚 **Python Tutorials** – Teaching and helping beginners  
-- 🎮 **2D Projects with Pygame** – Classic game mechanics in Python  
+### Stack
+
+**Languages:** Python, C++, TypeScript, JavaScript, HTML, CSS  
+**Web & Cloud:** Next.js, Firebase (Auth, Firestore, Hosting), Vercel, Render  
+**Tools:** Git, GitHub, VS Code, Unreal Engine, DaVinci Resolve
 
 ---
 
-## 📫 Contact  
-- 💌 Email: **rsulovbabk3@gmail.com**  
-- 🌐 GitHub: [github.com/gl1tch011](https://github.com/gl1tch011)  
+### Contact
 
----
-
-⭐️ From [Babek](https://github.com/gl1tch011)
+- **Email:** rsulovbabk3@gmail.com
+- **GitHub:** [github.com/gl1tch011](https://github.com/gl1tch011)
+- **Instagram:** [@10.gl1tch](https://www.instagram.com/10.gl1tch/)
